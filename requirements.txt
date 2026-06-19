@@ -1,0 +1,5 @@
+# Core framework (ADK 2.x brings the graph-based Workflow runtime).
+google-adk>=2.0.0
+
+# tzdata is only needed on some systems (e.g. Windows) for ZoneInfo lookups.
+tzdata; platform_system == "Windows"
